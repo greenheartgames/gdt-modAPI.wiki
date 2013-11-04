@@ -1,4 +1,4 @@
-Welcome to the gdt-modAPI wiki!
+Welcome to the gdt-modAPI wiki! Please feel free to contribute to this wiki.
 
 
 ##How-To's
