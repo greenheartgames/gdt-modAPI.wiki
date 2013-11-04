@@ -4,7 +4,7 @@ If no missionOverrides are specified for a given topic then a game follows the d
 
 The default values for all aspects (referred to as missions in code) are:
 
-- | Engine | Gameplay | Story / Quests | Dialogues | Level Design | AI | World Design | Graphics | Sound
+Genre / Mission | Engine | Gameplay | Story / Quests | Dialogues | Level Design | AI | World Design | Graphics | Sound
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----
 Action|1|0.9|0.7|0.6|0.9|1|0.8|1|0.9
 Adventure|0.7|0.8|1|1|0.8|0.7|1|0.9|0.8
