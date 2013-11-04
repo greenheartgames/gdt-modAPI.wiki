@@ -1,6 +1,7 @@
 ##Creating your mods
 
-Don't change codeNw.js in the game folder directly. If you want to mod the game, create your own mod package and copy it into ./mods
+If you want to mod the game, create your own mod package and copy it into ./mods
+(Don't change codeNw.js in the game folder directly. )
 
 Currently you also have to register it manually under ./mods/modConfig.js for it to load.
 
