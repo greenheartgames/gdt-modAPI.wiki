@@ -17,7 +17,7 @@ If it doesn't fit for other mods you can hijack the method to add your own behav
 var originalMethod = GDT.foo;
 var bar = function(){
 	//add your custom code
-	GDT.foo();//if appropriate, call the original logic
+	originalMethod();//if appropriate, call the original logic
 };
 
 GDT.foo = bar;//assign your custom method over the original.
