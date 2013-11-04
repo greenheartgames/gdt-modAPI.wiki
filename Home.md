@@ -1,4 +1,4 @@
 Welcome to the gdt-modAPI wiki!
 
 ##Important Concepts:
-[Weightings](Weightings)
+[Weightings](https://github.com/greenheartgames/gdt-modAPI/wiki/Weightings)
