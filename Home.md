@@ -1,5 +1,9 @@
 Welcome to the gdt-modAPI wiki! Please feel free to contribute to this wiki.
 
+This wiki is for both documenting the gdt-modAPI mod itself, as well as concepts and techniques from the game code.
+
+Needless to say that this wiki contains lots of __SPOILERS__ so unless you are interested in modding Game Dev Tycoon these pages will probably not add to your enjoyment of the game.
+
 
 ##How-To's
 
