@@ -13,7 +13,7 @@ Simulation|0.9|1|0.8|0.7|0.9|1|0.8|1|0.9
 Strategy|0.9|1|0.8|0.7|1|0.9|1|0.8|0.9
 Casual|0.6|1|0.7|0.7|1|0.6|0.7|1|0.9
 
-These default values are true for games in these genres. The values are best read in group of threes, corresponding to the development stages:
+These are the _default_ weightings for games in a given genre. The values are best read in group of threes, corresponding to the development stages:
 
 1. Engine, Gameplay, Story / Quests
 1. Dialogues, Level Design, AI
