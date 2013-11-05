@@ -15,6 +15,7 @@ property (__bold__ means mandatory) | description
 __id__|globally unique id for this event
 isRandom|if set to true then this event will be part of the pool of events that can trigger from time to time (a random event happens every 36 + 48 * random() weeks by default)
 date|string in the format of y/m/w referring to a [Date](date)- if specified this event will fire on or after this date
+ignoreGameLengthModifier | if set to true, the date specified will not be adjusted based on the game length selected by the player (see [Date](Date) for details)
 trigger| `function(company)` a custom method that will be queried repeatedly to see if the event should trigger.
 maxTriggers | (int) specifies the maximum number a event can trigger.
 __notification or getNotification__ | property or a  method that gives access to the [Notification](Notification) object defining the actual event UI.
