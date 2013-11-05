@@ -7,8 +7,8 @@ GDT.addTopics([
 	{ 
 		id: "Assassin", 
 		name: "Assassin".localize("game topic"), 
-		genreWeightings: [1, 1, 1, .6, .6, .6], 
-		audienceWeightings: [0.6, 0.8, 1] 
+		genreWeightings: [1, 0.7, 1, .6, .8, .7], 
+		audienceWeightings: [0.6, 0.9, 1] 
 	}
 ]);
 ```
