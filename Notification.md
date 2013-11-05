@@ -27,3 +27,19 @@ adjustHype | `function({amount:value})` - adjusts the hype of the current game
 adjustFans | `function({amount:value})` - adjusts the fans of the company
 setFlag| `function({key:key, value:value})` - sets a custom flag on the `company.flags` collection. (accessible via `GameManager.company.flags[key]`)
 split | (advanced use only) - splits a Notification that uses {n} into separate Notification objects.
+
+### Advanced Uses
+
+#### Multiple Screens
+Often, it's better to break up longer texts into multiple _screens_. Rather than specifying multiple Notifications you can do this by adding a `{n}` inside the text of a notification. `{n}` (n, stands for new) will cause the text to be split and the parts will be shown in different screens. Depending on how many `{n}` you use, you can also override the `buttonText` and the `image` for each Notification separately, simply by specifying an array of texts and images.
+If you use `options` then these will only show on the last screen of the notification.
+
+####Manually adding notifications
+
+Usually you will want to add notifications via the [GDT.AddEvent](GDT.AddEvent) API but you can also add a Notification on its own to the game by directly adding it to the `GameManager.company.notifications` array.
+
+Example
+```
+GameManager.company.notifications.push(new Notification("News".localize(), "My custom notification".localize()));
+```
+
