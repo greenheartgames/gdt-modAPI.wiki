@@ -43,3 +43,5 @@ Example
 GameManager.company.notifications.push(new Notification("News".localize(), "My custom notification".localize()));
 ```
 
+__Note__: GameManager.company is only available when a game is running/loaded. It will be undefined when loading your mod.
+
