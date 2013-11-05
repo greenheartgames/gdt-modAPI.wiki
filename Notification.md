@@ -7,7 +7,7 @@ Properties
 property (bold means mandatory) | description
 ----|----
 __header__|the header/caption text for the message.
-__text__|the text for the Notification (see advanced text uses further below).
+__text__|the text for the Notification (can include {n} to define multiple screens at once - see advanced uses below).
 buttonText|(default: OK) the button text or texts for the message.
 weeksUntilFired | (default: 0) the delay in weeks (float) when the notification should actually be displayed.
 image | the image or images shown to the left of the notification window (image needs to be 200x200)
