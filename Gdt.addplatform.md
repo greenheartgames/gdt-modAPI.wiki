@@ -36,6 +36,6 @@ GDT.addPlatform({
 ### Notes
 
 Most properties are required.
-`genreWeightings` and `audienceWeightings` work like [usual](Weightings].
+`genreWeightings` and `audienceWeightings` work like [usual](Weightings).
 `techLevel` goes from 1 to 7, where 7 is super advanced and 1 is the G64 era.
 events is an optional array of a [Event objects](GDT.AddEvent). Use it to create a story. Make sure to use `General.getETADescription()` to talk about time spans (see [Date](Date) for details).
