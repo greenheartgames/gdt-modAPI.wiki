@@ -25,4 +25,4 @@ Code example:
 "Today, Ninvento has confirmed recent rumours and announced their plans to release a new home gaming console called 'TES' {0}.\nThe console features cartridge based games and a uniquely designed controller.".localize("{0} is date referral sentence fragment").format(General.getETADescription('1/10/2', '2/1/2'))
 ```
 
-`General.getETADescription` takes two dates, the first the date when this message is shown and the second a date that is referred to in the text. The method will return a sentence fragment like 'later this month', 'in two months' or 'later next year' as appropriate. This is a frequent technique used in story events relating to platform releases.
+`General.getETADescription` takes two dates, first the date when the message is shown and second, a date that is referred to in the text. The method will return a sentence fragment like 'later this month', 'in two months' or 'later next year', as appropriate. This is a frequent technique used in story events relating to platform releases and should be used whenever referring to a future events when the event itself does not use `event.ignoreGameLengthModifier`.
