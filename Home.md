@@ -13,5 +13,7 @@ Needless to say that this wiki contains lots of __SPOILERS__ so unless you are i
 
 [GDT.addTopics](wiki/Adding Topics)
 
+[GDT.addEvent](wiki/GDT.addEvent)
+
 ##Important Concepts:
 [Weightings](https://github.com/greenheartgames/gdt-modAPI/wiki/Weightings)
