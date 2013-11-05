@@ -26,3 +26,4 @@ adjustCash | `function({amount:value, label:label})` - adjusts the cash of the c
 adjustHype | `function({amount:value})` - adjusts the hype of the current game
 adjustFans | `function({amount:value})` - adjusts the fans of the company
 setFlag| `function({key:key, value:value})` - sets a custom flag on the `company.flags` collection. (accessible via `GameManager.company.flags[key]`)
+split | (advanced use only) - splits a Notification that uses {n} into separate Notification objects.
