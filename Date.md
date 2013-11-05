@@ -12,7 +12,7 @@ By default, the game runs for 35 years which, for historical reasons, is impleme
 
 You don't have to worry about the modifier in code but when defining dates on an event ([GDT.addEvent](GDT.addEvent)) for example, you need to be aware that all dates in code are based on a `gameLengthModifier` of 1. This means that if you define a date as `30/1/1` and a player is playing with the default game length setting, the event will actually fire on  `35/1/1`. If the player would play the 42 year version it would fire on `42/1/1`. (You can disable this for events by setting the `event.ignoreGameLengthModifier` to true.)
 
-### Advanced uses
+### Advanced uses (Dynamically referring to a time span in stories)
 In story events there are often situations where a future event is announced. Example: 
 
 > Today, Ninvento has confirmed recent rumours and announced their plans to release a new home gaming console called 'TES' __in two months__.
