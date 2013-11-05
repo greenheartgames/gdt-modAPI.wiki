@@ -11,7 +11,7 @@ You can add an event by calling `GDT.addEvent` and passing in a `event` object.
 ###Notification object definition
 
 property (__bold__ means mandatory) | description
---|--
+-----|-----
 __id__|globally unique id for this event
 isRandom|if set to true then this event will be part of the pool of events that can trigger from time to time (a random event happens every 36 + 48 * random() weeks by default)
 date|string in the format of y/m/w referring to a [Date](date)- if specified this event will fire on or after this date
