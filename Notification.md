@@ -1,8 +1,11 @@
 The `Notification` object is the central way to define what is shown in a popup-message.
 
-### Definition
+Creating the object
 
-Properties
+`new Notification(header, text, buttonText, weeksUntilFired)`
+or `new Notification({})` where `{}` object defines properties as listed below.
+
+### Properties
 
 property (bold means mandatory) | description
 ----|----
@@ -14,6 +17,7 @@ image | the image or images shown to the left of the notification window (image 
 options | array of button texts to give multi-choice options (__between 2 and 3__)
 sourceId | __required when using options__ - the `id` of the event that should be notified when an option is selected. If this is not specified or a match is not found options won't do anything.
 
+### Methods
 The `Notification` object also defines utility methods which can be used to define what should happen __after__ a notification is displayed.
 
 method | description
