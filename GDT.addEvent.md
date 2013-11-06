@@ -4,9 +4,9 @@ Events can be anything from simple popup messages that show at a certain date, t
 
 ### Adding events
 
-You can add an event by calling `GDT.addEvent` and passing in a `event` object.
+You can add an event by calling `GDT.addEvent` and passing in a event object.
 
-###Notification object definition
+###object definition
 
 property (__bold__ means mandatory) | description
 -----|-----
