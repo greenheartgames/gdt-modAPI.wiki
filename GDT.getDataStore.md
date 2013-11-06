@@ -6,7 +6,7 @@ Usage is fairly simply.
 var dataStore = GDT.getDataStore("my-plugin-id");
 ```
 
-This will return on object with a `data` and a `settings` member. You can use `dataStore.data` to access __save-game specific data__ and `dataStore.settings` to access __game-wide settings__.
+This will return a object with a `data` and a `settings` member. You can use `dataStore.data` to access __save-game specific data__ and `dataStore.settings` to access __game-wide settings__.
 
 .data | .settings
 ----|----
