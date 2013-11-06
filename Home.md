@@ -18,3 +18,9 @@ Needless to say that this wiki contains lots of __SPOILERS__ so unless you are i
 [GDT.addPlatform](wiki/GDT.addPlatform)
 
 [GDT.getDataStore](wiki/GDT.getDataStore) (persisting mod-specific data)
+
+### Game Code object documentation
+
+[Company](wiki/GameManager.company)
+
+[Game](wiki/Game)
