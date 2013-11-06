@@ -49,7 +49,7 @@ Example:
 This adds a custom event handler that will be called whenever one week passes in the game.
 ```
 var handler = function (e) {
-	//custom code
+	//custom code which will be called whenever one week passes.
 };
 
 GDT.on(GDT.eventKeys.gameplay.weekProceeded, handler);
