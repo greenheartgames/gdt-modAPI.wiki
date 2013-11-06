@@ -1,11 +1,35 @@
 ##Creating your mods
 
 If you want to mod the game, create your own mod package and copy it into ./mods
-(Don't change codeNw.js in the game folder directly. )
 
-Currently you also have to register it manually under ./mods/modConfig.js for it to load.
+A mod package requires at least two files. A package.json file describing the package and a corresponding _main_ JavaScript file:
 
-For an example look at the mod-API mod that ships with GDT.
+Example:
+
+```
+{
+	"id" : "myMod",
+	"name" : "My Mod",
+	"version: "0.1.0",
+	"author":"John Doe <john@example.com>",
+	"description" : "Example Mod",
+	"url" : "http://www.example.com",
+	"main" : "./myScript",
+	"dependencies" : {
+		"gdt-modAPI":"0.1.x"
+	}
+}
+```
+
+__Note__:
+
+* id, name, version, author, description and main are all required fields.
+* you can also specify a url to your mod's website
+* dependencies to other mods can be defined in the dependencies object, this is modelled after the [package.json guide](http://package.json.nodejitsu.com/). By default you probably want to include the dependency to the `gdt-modAPI 0.1.x`
+
+Then, you can simply deploy the package.json and the myScript.js file in a sub-directory under ./mods
+
+Currently (until we have a modding UI integrated), you also have to register it manually under ./mods/modConfig.js for the mod to load.
 
 If you find the need to change/adapt a specific method in the games code, check first if there is support in this API.
 
