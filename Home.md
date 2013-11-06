@@ -21,6 +21,8 @@ Needless to say that this wiki contains lots of __SPOILERS__ so unless you are i
 
 ### Game Code object documentation
 
+[GDT](wiki/GDT (object))
+
 [Company](wiki/GameManager.company)
 
 [Game](wiki/Game)
