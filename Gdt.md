@@ -1,6 +1,6 @@
 GDT is the main object where official mod add-ons are added to. Most gdt-modAPI methods are called via GDT.x
 
-The `GDT` object itself is not defined via the mod but is part of the game itself and offers a number of events that can be consumed via the `GDT.on` method.
+Even though most of the functionality available via `GDT` is added by the gdt-modAPI, the `GDT` object itself is not defined via the mod but is part of the game itself and offers a number of events that can be consumed via the `GDT.on` method.
 
 ## Event keys 
 (Greenheart Games consider adding more events in the future, so please tell us if you need some that are not available yet)
