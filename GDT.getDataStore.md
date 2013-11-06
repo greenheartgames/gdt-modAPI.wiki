@@ -6,7 +6,11 @@ Usage is fairly simply.
 var dataStore = GDT.getDataStore("my-plugin-id");
 ```
 
-Then you can use `dataStore.data` to access save-game specific data and `dataStore.settings` to access game-wide settings.
+This will return on object with a `data` and a `settings` member. You can use `dataStore.data` to access __save-game specific data__ and `dataStore.settings` to access __game-wide settings__.
+
+.data | .settings
+----|----
+used to store save-game specific settings. when loading a game this will be reinitialized with the appropriate data from the save. all game-state related data should be stored here.|used to store game-wide settings. regardless of save game these will always be there. only use this for general-purpose settings. do not use for game state.
 
 Both `data` and `settings` objects are simply JS objects that will be persisted via JSON automatically when saving/loading games.
 
