@@ -56,4 +56,7 @@ GDT.on(GDT.eventKeys.gameplay.weekProceeded, handler);
 ```
 
 #### Advanced uses
+
+Most of the events pass more information via the parameter passed to the handler and assign a `this` object of interest. If the documentation does not say then it's best to check this out in DEBUG to see what data is available.
+
 `GDT.on`, `GDT.off` and `GDT.fire` can be used for your own custom events as well. just make sure the key used is globally unique.
