@@ -25,7 +25,7 @@ __Note__:
 
 * id, name, version, author, description and main are all required fields.
 * you can also specify a url to your mod's website
-* dependencies to other mods can be defined in the dependencies object, this is modelled after the [package.json guide](http://package.json.nodejitsu.com/). By default you probably want to include the dependency to the `gdt-modAPI 0.1.x`. There is no auto-install of dependencies but we use this info to figure out what mods to load first.
+* dependencies to other mods can be defined in the dependencies object, this is modelled after the [package.json guide](http://package.json.nodejitsu.com/) but there is no auto-install. We use this info to figure out which mods should be loaded first. By default you probably want to include the dependency to the `gdt-modAPI 0.1.x`.
 
 Then, you can simply deploy the package.json and the myScript.js file in a sub-directory under ./mods
 
