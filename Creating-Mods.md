@@ -31,4 +31,4 @@ Then, you can simply deploy the package.json and your JavaScript file (in above 
 
 Currently (until we have a modding UI integrated), you also have to register it manually under ./mods/modConfig.js for the mod to load.
 
-Once you register your mod your JavaScript file will be loaded with the game and you can use all [Modding API's]().
+Once you register your mod your JavaScript file will be loaded with the game and you can use all [Modding API's](https://github.com/greenheartgames/gdt-modAPI/wiki).
