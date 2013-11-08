@@ -1,4 +1,4 @@
-The Desktop versions of Game Dev Tycoon are powered by [node-webkit](https://github.com/rogerwang/node-webkit) which is essentially a chromium-based web browser that allows offline html apps. Node-webkit ships ships with great debugging tools which you can leverage to develop and debug your mods.
+The Desktop versions of Game Dev Tycoon are powered by [node-webkit](https://github.com/rogerwang/node-webkit) which is essentially a chromium-based web browser that allows offline html apps. Node-webkit ships with great debugging tools which you can leverage to develop and debug your mods.
 
 To debug mods you can enable a toolbar in Game Dev Tycoon by editing the `package.json` file which lives inside the root folder of the Game Dev Tycoon installation.
 
