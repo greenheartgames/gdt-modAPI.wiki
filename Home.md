@@ -11,6 +11,8 @@ Needless to say that this wiki contains lots of __SPOILERS__ so unless you are i
 
 [Advanced Modding](wiki/Advanced Modding)
 
+[Debugging Mods](wiki/Debugging Mods)
+
 ##API Documentation
 
 [GDT.addTopics](wiki/Adding Topics)
