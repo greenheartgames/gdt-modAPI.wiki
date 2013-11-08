@@ -1,3 +1,5 @@
+Game Dev Tycoon is written using HTML/JavaScript and CSS. Mods use the same technology.
+
 Before getting to the fun part and starting your modding adventures you have to read and agree to the Modding Agreement which is located under ./mods and available on our [website](http://www.greenheartgames.com/legal/game-dev-tycoon-modding-agreement). If you don't agree with the Modding Agreement you do not have a legal right to mod the game.
 
 ## Creating your own mod
