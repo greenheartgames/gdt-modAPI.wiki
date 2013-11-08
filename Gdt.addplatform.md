@@ -40,8 +40,8 @@ member (bold is mandatory) | description
 __id__ | globally unique id
 __name__ | display name
 __company__ | the name of the company which publishes this console
-__startAmount__ | the amount of consoles sold on release (units in million)
-__unitsSold__  | the amount of consoles sold until the console goes off market (units in million)
+__startAmount__ | the amount of consoles available on release date (units in million)
+__unitsSold__  | the amount of consoles available when the console goes off market (units in million)
 marketKeyPoints | optional array to define a non-linear development of the units of available on the market. consists of pairs of data and amount. on which date how many units are sold (in million)
 __licencePrize__  | the price in cr the player has to pay to be able to develop for this console
 __published*__ | date the console will be publishes 
