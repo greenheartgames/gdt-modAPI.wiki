@@ -1,10 +1,10 @@
-##Creating your mods
+Before getting to the fun part and starting your modding adventures you have to read and agree to the Modding Agreement which is located under ./mods and available on our [website](http://www.greenheartgames.com/legal/game-dev-tycoon-modding-agreement). If you don't agree with the Modding Agreement you do not have a legal right to mod the game.
 
-If you want to mod the game, create your own mod package and copy it into ./mods
+## Creating your own mod
 
-A mod package requires at least two files. A package.json file describing the package and a corresponding _main_ JavaScript file:
+A mod package requires at least two files. A package.json file describing the package and a corresponding _main_ JavaScript file.
 
-Example:
+Example (package.json):
 
 ```
 {
@@ -27,24 +27,8 @@ __Note__:
 * you can also specify a url to your mod's website
 * dependencies to other mods can be defined in the dependencies object, this is modelled after the [package.json guide](http://package.json.nodejitsu.com/) but there is no auto-install. We use this info to figure out which mods should be loaded first. By default you probably want to include the dependency to the `gdt-modAPI 0.1.x`.
 
-Then, you can simply deploy the package.json and the myScript.js file in a sub-directory under ./mods
+Then, you can simply deploy the package.json and your JavaScript file (in above example the myScript.js file ) into a sub-directory under ./mods
 
 Currently (until we have a modding UI integrated), you also have to register it manually under ./mods/modConfig.js for the mod to load.
 
-If you find the need to change/adapt a specific method in the games code, check first if there is support in this API.
-
-If there is no support but it fits well as a general purpose method for other mods consider forking the API to implement it and then create a pull request.
-
-If it doesn't fit for other mods you can hijack the method to add your own behaviour:
-
-```
-var originalMethod = GDT.foo;
-var bar = function(){
-	//add your custom code
-	originalMethod();//if appropriate, call the original logic
-};
-
-GDT.foo = bar;//assign your custom method over the original.
-```
-
-If you want your mod to work with others be very careful on how you change behaviors like this. Please also note that excessive copying of code from the original source is against the Modding Agreement.
+Once you register your mod your JavaScript file will be loaded with the game and you can use all [Modding API's](wiki).
