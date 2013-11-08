@@ -7,3 +7,5 @@ Just set the `toolbar` parameter that is visible inside the `package.json` to tr
 When you start Game Dev Tycoon you can then see the node-webkit toolbar. Remember that you can also switch into windowed mode from the games settings menu which will make debugging easier.
 
 In the toolbar just click the 'stack' icon which then brings up the developer tools. Go to `Sources` and open the left side-bar and you will see all loaded JavaScript files.
+
+Once you open a file you can set breakpoints and access all sorts of other debugging tools.
