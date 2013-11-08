@@ -33,6 +33,27 @@ GDT.addPlatform({
 });
 ```
 
+###Platform object
+
+member (bold is mandatory) | description
+----|----
+__id__ | globally unique id
+__name__ | display name
+__company__ | the name of the company which publishes this console
+__startAmount__ |
+__unitsSold__  |
+marketKeyPoints | optional array to define a non-linear development of the units of available on the market
+__licencePrize__  | the price in cr the player has to pay to be able to develop for this console
+__published*__ | date the console will be publishes 
+__platformRetireDate*__ | date the console goes off the market
+__developmentCost__ | base value for development cost to develop a game on this console.
+__genreWeightings__ | see [Weightings](Weightings)
+__audienceWeightings__ | see [Weightings](Weightings)
+__techLevel__ | how advanced the technology of this console is (between 1 (very low tech) to 7 (very high tech)
+__iconUri__ | the uri to the image file for this console. image should be square and 200x200
+events | array of Event objects to define a story for this console (see [GDT.AddEvent](GDT.AddEvent))
+
+__*__all Dates will be affected by the gameLengthModifier, see [Date](Date) for details.
 ### Notes
 
 * Most properties are required.
