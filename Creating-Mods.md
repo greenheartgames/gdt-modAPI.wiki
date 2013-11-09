@@ -12,8 +12,8 @@ Example (package.json):
 {
 	"id" : "myMod",
 	"name" : "My Mod",
-	"version: "0.1.0",
-	"author":"John Doe <john@example.com>",
+	"version" : "0.1.0",
+	"author" :"John Doe <john@example.com>",
 	"description" : "Example Mod",
 	"url" : "http://www.example.com",
 	"main" : "./myScript",
