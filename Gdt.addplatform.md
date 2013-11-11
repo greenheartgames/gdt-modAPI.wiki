@@ -61,4 +61,4 @@ __*__all Dates will be affected by the gameLengthModifier, see [Date](Date) for 
 * `genreWeightings` and `audienceWeightings` work like [usual](Weightings).
 * `techLevel` goes from 1 to 7, where 7 is super advanced and 1 is the G64 era.
 * events is an optional array of a [Event objects](GDT.AddEvent). Use it to create a story. Make sure to use `General.getETADescription()` to talk about time spans (see [Date](Date) for details).
-* __You must have the rights do use the name or images for the platforms you add.__ Unless you somehow have written authorization from companies, do __not__ add image of real consoles or use real product names. To prevent trouble and to fit in with the original game, it's best to create parodies or fictional consoles and design the images yourself.
+* __You must have the rights do use the name or images for the platforms you add.__ Unless you somehow have written authorization from companies, do __not__ add images of real consoles or use real product names. To prevent trouble and to fit in with the original game, it's best to create parodies or fictional consoles and design the images yourself.
