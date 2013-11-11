@@ -1,6 +1,6 @@
 If the default [Modding API's](https://github.com/greenheartgames/gdt-modAPI/wiki) are not enough to realize your mod idea you can use the power of HTML 5 to change nearly every aspect of the game.
 
-Doing this requires a bit of studying the games own source code (available under ./compressed/codeNw.js). You can use a beautifier such as http://jsbeautifier.org/ to make reading the code easier.
+Doing this requires a bit of studying the games own source code (available under ./compressed/codeNw.js). You can use a beautifier to make reading the code easier.
 
 __Important__: While it's fine to read the code in order to make a mod for Game Dev Tycoon, it is against the EULA and Modding Agreement to reverse engineer or re-use the code or techniques in the code for any purpose other than modding the game. Game Dev Tycoon is __NOT__ open source, it is a proprietary product owned by Greenheart Games Pty. Ltd. - If you have any questions please consult the EULA, Modding Agreement or contact legal@greenheartgames.com
 
