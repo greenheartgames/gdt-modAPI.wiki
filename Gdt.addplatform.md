@@ -42,9 +42,9 @@ __name__ | display name
 __company__ | the name of the company which publishes this console
 __startAmount__ | the amount of consoles available on release date (units in million)
 __unitsSold__  | the amount of consoles available when the console goes off market (units in million)
-marketKeyPoints | optional array to define a non-linear development of the units of available on the market. consists of pairs of data and amount. how many units are available on which date (in million)
+marketKeyPoints | optional array to define a non-linear development of the units available on the market. consists of pairs of data and amount. how many units are available on which date (in million)
 __licencePrize__  | the price in cr the player has to pay to be able to develop for this console
-__published*__ | date the console will be publishes 
+__published*__ | date the console will be published 
 __platformRetireDate*__ | date the console goes off the market
 __developmentCost__ | base value for development cost to develop a game on this console.
 __genreWeightings__ | see [Weightings](Weightings)
