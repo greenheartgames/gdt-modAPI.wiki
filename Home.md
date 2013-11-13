@@ -23,6 +23,8 @@ If you want to discuss modding please head to our forum and use the [modding cat
 
 [GDT.addPlatform](wiki/GDT.addPlatform)
 
+[GDT.addResearch](wiki/GDT.addResearch)
+
 [GDT.getDataStore](wiki/GDT.getDataStore) (persisting mod-specific data)
 
 ### Game Code object documentation
