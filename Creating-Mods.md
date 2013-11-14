@@ -31,6 +31,6 @@ __Note__:
 
 Then, you can simply deploy the package.json and your JavaScript file (in above example the myScript.js file ) into a sub-directory under ./mods
 
-Currently (until we have a modding UI integrated), you also have to register it manually under ./mods/modConfig.js for the mod to load.
+Next time you start Game Dev Tycoon you can enable your Mod in the main menu of the game. After that a restart of the game is neccessary. (Mods shown in red are mods with broken dependencies)
 
-Once you register your mod your JavaScript file will be loaded with the game and you can use all [Modding API's](https://github.com/greenheartgames/gdt-modAPI/wiki).
+The enabled mods will be loaded automatically with the game and you can use all [Modding API's](https://github.com/greenheartgames/gdt-modAPI/wiki).
