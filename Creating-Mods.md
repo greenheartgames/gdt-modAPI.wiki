@@ -16,7 +16,7 @@ Example (package.json):
 	"author" : "John Doe <john@example.com>",
 	"description" : "Example Mod",
 	"url" : "http://www.example.com",
-	"main" : "./myScript",
+	"main" : "./myScript.js",
 	"dependencies" : {
 		"gdt-modAPI":"0.1.x"
 	}
