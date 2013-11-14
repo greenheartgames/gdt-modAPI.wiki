@@ -23,7 +23,7 @@ If you want to discuss modding please head to our forum and use the [modding cat
 
 [GDT.addPlatform](wiki/GDT.addPlatform)
 
-[GDT.addResearchItem](wiki/GDT.addResearch)
+[GDT.addResearchItem](wiki/GDT.addResearchItem)
 
 [GDT.getDataStore](wiki/GDT.getDataStore) (persisting mod-specific data)
 
