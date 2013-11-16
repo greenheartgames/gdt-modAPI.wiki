@@ -9,3 +9,5 @@ When you start Game Dev Tycoon you can then see the node-webkit toolbar. Remembe
 In the toolbar just click the 'stack' icon which then brings up the developer tools. Go to `Sources` and open the left side-bar and you will see all loaded JavaScript files.
 
 Once you open a file you can set breakpoints and access all sorts of other debugging tools.
+
+Alternatively you can use the remote debugging feature of node-webkit as described in [HOWTO Debug Game Dev Tycoon](http://forum.greenheartgames.com/t/howto-debug-game-dev-tycoon/8847)
