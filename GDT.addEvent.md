@@ -108,7 +108,7 @@ GDT.addEvent(myRandomEvent);
 };
 ```
 
-You can also get the custom event to happen on a certain date in Game Dev Tycoon, such as 1/1/1, the beginning of the game, or put a custom date and have the evnt be something random that is video game related.
+You can also get the custom event to happen on a certain date in Game Dev Tycoon, such as 1/1/1, the beginning of the game, or put a custom date and have the event be something random that is video game related.
 
 Special Code:
 ```javascript
