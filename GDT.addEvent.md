@@ -113,8 +113,8 @@ You can also get the custom event to happen on a certain date in Game Dev Tycoon
 Special Code:
 ```javascript
 		
-	      mod.addEventmyRandomEvent = function() {
-              var eventId = "00000000001-1111-1111-1111-GREENHEARTGAMES";
+	     mod.addEventmyRandomEvent = function() {
+             var eventId = "00000000001-1111-1111-1111-GREENHEARTGAMES";
 		
 		var myRandomEvent = {
 			id: eventId,
