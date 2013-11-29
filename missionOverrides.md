@@ -36,8 +36,7 @@ Example (topic definition for the _Music_ topic):
 		[0, 0, 0, 0, 0, 0, 0.9, 0.8, 1],
 		[0, 0, 0, 0, 0, 0, 0.8, 0.9, 1],
 		[0, 0, 0, 0, 0, 0, 0.9, 0.8, 1],
-		[0, 0, 0, 0, 0, 0, 0.7, 0.9, 1]
-	]
+		[0, 0, 0, 0, 0, 0, 0.7, 0.9, 1]]
 }
 ```
 As you can see the above matrix provides the missionOverrides values for _World Design_, _Graphis_ and _Sound_ to essentially say that for _Music_ games, _Sound_ is always more important than the other parts of the game. The rest of the matrix are __0 values__ which indicate that no override should take place.
