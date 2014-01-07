@@ -40,8 +40,8 @@ Example (topic definition for the _Music_ topic):
 	]
 }
 ```
-As you can see the above matrix provides the missionOverrides values for _World Design_, _Graphis_ and _Sound_ to essentially say that for _Music_ games, _Sound_ is always more important than the other parts of the game. The rest of the matrix are __0 values__ which indicate that no override should take place.
+As you can see the above matrix provides the missionOverrides values for _World Design_, _Graphics_ and _Sound_ to essentially say that for _Music_ games, _Sound_ is always more important than the other parts of the game. The rest of the matrix are __0 values__ which indicate that no override should take place.
 
 __Tips:__
 
-When using missionOverrides it's usually best to override all values in a development phase (if you override   Engine for example, you should also override Gameplay and Story/Quests). The values work best when they provide a range of values inside each development phase. Each phase should have one area rated __1__ and one that is rated <= __0.8__. This makes the slider selection more meaningful and the review algorithm is tuned to expect such a structure.
+When using missionOverrides, it's usually best to override all values in a development phase (if you override Engine for example, you should also override Gameplay and Story/Quests). The values work best when they provide a range of values inside each development phase. Each phase should have one area rated __1__ and one that is rated <= __0.8__. This makes the slider selection more meaningful and the review algorithm is tuned to expect such a structure.
