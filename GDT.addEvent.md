@@ -11,10 +11,10 @@ You can add an event by calling `GDT.addEvent` and passing in a event object.
 property (__bold__ means mandatory) | description
 -----|-----
 __id__|globally unique id for this event
-isRandom|if set to true then this event will be part of the pool of events that can trigger from time to time (random events happen every 36 + 48 * random() weeks by default)
+isRandomEvent|if set to true then this event will be part of the pool of events that can trigger from time to time (random events happen every 36 + 48 * random() weeks by default)
 date|string in the format of y/m/w referring to a [Date](date)- if specified this event will fire on or after this date
 ignoreGameLengthModifier | if set to true, the date specified will not be adjusted based on the game length selected by the player (see [Date](Date) for details)
-trigger| `function(company)` a method that can be used to check custom rules to decide if a event should trigger. this method will be queried repeatedly to see if the event should trigger. if the event is not a random event (`isRandom` is false) this will be queried every second or so.
+trigger| `function(company)` a method that can be used to check custom rules to decide if a event should trigger. this method will be queried repeatedly to see if the event should trigger. if the event is not a random event (`isRandomEvent` is false) this will be queried every second or so.
 maxTriggers | (int) specifies the maximum number a event can trigger.
 __notification or getNotification__ | property or a  method that gives access to the [Notification](Notification) object defining the actual event UI.
 complete|`function(decision)` a callback method that will be called when the user decides on an action inside a [Notification](Notification) - __Note__: for this call to work the `Notification` needs to specify the `sourceId` with the same value as the `id` of the event.
@@ -35,7 +35,7 @@ var eventId = "F413351E-2108-4967-A989-A7E98D4DEED5";//any string, but needs to 
 
 var myRandomEvent = {
 	id: eventId,
-	isRandom: true, //if you want to test this event, you can set this to false and it will trigger during dev. of the first game.
+	isRandomEvent: true, //if you want to test this event, you can set this to false and it will trigger during dev. of the first game.
 	maxTriggers: 1,
 	trigger: function (company) {
 		//only in first office and only while a game is in development.
