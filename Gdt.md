@@ -8,21 +8,24 @@ Even though most of the functionality available via `GDT` is added by the gdt-mo
 ```
 GDT.eventKeys = {
 	gameplay: {
-		afterGameReview: 'gameplay.afterGameReview',
-		beforeGameReview: 'gameplay.beforeGameReview',
-		afterReleaseGame: 'gameplay.afterReleaseGame',
-		beforeReleaseGame: 'gameplay.beforeReleaseGame',
-		contractFinished: 'gameplay.contractFinished',
-		contractStarted: 'gameplay.contractStarted',
-		engineFinished: 'gameplay.engineFinished',
-		engineStarted: 'gameplay.engineStarted',
-		featureFinished: 'gameplay.featureFinished',
-		gameDefinitionCanceled: 'gameplay.gameDefinitionCanceled',
-		researchCompleted: 'gameplay.researchCompleted',
-		researchStarted: 'gameplay.researchStarted',
-		salesCalculated: 'gameplay.salesCalculated',
-		trainingFinished: 'gameplay.trainingFinished',
-		weekProceeded: 'gameplay.weekProceeded'
+		afterGameReview: 'gameplay.afterGameReview', //{ company, game, reviews}
+		beforeGameReview: 'gameplay.beforeGameReview', //{ company, game}
+		afterReleaseGame: 'gameplay.afterReleaseGame', //{company, game}
+		beforeReleaseGame: 'gameplay.beforeReleaseGame', //{company, game}
+		contractFinished: 'gameplay.contractFinished',//{company, contract}
+		contractStarted: 'gameplay.contractStarted',//{company, contract}
+		engineFinished: 'gameplay.engineFinished',//{company, engine}
+		engineStarted: 'gameplay.engineStarted',//{company}
+		featureFinished: 'gameplay.featureFinished',//{company, feature}
+		gameDefinitionCanceled: 'gameplay.gameDefinitionCanceled',//{company}
+		researchCompleted: 'gameplay.researchCompleted',//{company, researchItem}
+		researchStarted: 'gameplay.researchStarted',//{company, researchItem}
+		salesCalculated: 'gameplay.salesCalculated',//{company, game}
+		trainingFinished: 'gameplay.trainingFinished',//{staff, training}
+		weekProceeded: 'gameplay.weekProceeded',//{company}
+		staffApplicantsGenerated:'gameplay.staffApplicantsGenerated',//{applicants, settings, rng}
+		staffHired: 'gameplay.staffHired',//{character, applicant}
+		staffFired: 'gameplay.staffFired'//{character}
 	},
 	ui: {
 		dialogOpen: 'ui.dialogOpen',
@@ -32,7 +35,14 @@ GDT.eventKeys = {
 	},
 	saves: {
 		saving: 'saves.saving',
-		loading: 'saves.loading'
+		loading: 'saves.loading',
+		loaded: 'saves.loaded',
+		newGame: 'saves.newGame'
+	},
+	mod: {
+		loaded: 'mod.loaded',
+		loadError: 'mod.loadError',
+		allLoaded: 'mod.allLoaded'
 	}
 };
 ```
