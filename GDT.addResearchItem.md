@@ -23,7 +23,7 @@ member (bold is mandatory) | description
 __id__ | globally unique id
 __name__ | display name
 __v__| the technology level of the research
-__category__| the category the research belongs to
+__category__| the category the research belongs to, must be: "Dialogs" "AI" "Level Design" "Gameplay" "Engine" "Story/Quests" "Sound" "Graphic" or "World Design"
 __categoryDisplayName__| almost the same as the normal category property, but this category your research will be placed when you create a custom engine
 
 __V value__ | Points Cost | Duration | Dev Cost | Engine Points | Engine Cost
