@@ -7,6 +7,7 @@ Needless to say that this wiki contains lots of __SPOILERS__ so unless you are i
 If you want to discuss modding please head to our forum and use the [modding category](http://forum.greenheartgames.com/category/game-dev-tycoon/modding).
 
 
+
 ##How-To's
 
 [Creating Mods](wiki/Creating-Mods)
