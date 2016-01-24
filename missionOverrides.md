@@ -25,13 +25,14 @@ While this might be true for _most_ Action games it isn't true for all of them. 
 
 Example (topic definition for the _Music_ topic):
 ```
-//overrides matrix: rows: action, adventure, rpg, sim, strategy, casual
-//columns: engine, gameplay, story/quests, dialogues, level design, AI, world design, graphics, sound
 {
 	id: "Music", 
 	name: "Music".localize("game topic"),
 	genreWeightings: [1, .9, .6, 1, .6, 1],
 	audienceWeightings: [1, 0.9, 0.8],
+
+	//overrides matrix: rows: action, adventure, rpg, sim, strategy, casual
+	//columns: engine, gameplay, story/quests, dialogues, level design, AI, world design, graphics, sound
 	missionOverrides: [
 		[0, 0, 0, 0, 0, 0, 0.8, 0.9, 1],
 		[0, 0, 0, 0, 0, 0, 0.9, 0.8, 1],
