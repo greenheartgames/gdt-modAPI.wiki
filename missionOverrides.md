@@ -25,6 +25,8 @@ While this might be true for _most_ Action games it isn't true for all of them. 
 
 Example (topic definition for the _Music_ topic):
 ```
+//overrides matrix: rows: action, adventure, rpg, sim, strategy, casual
+//columns: engine, gameplay, story/quests, dialogues, level design, AI, world design, graphics, sound
 {
 	id: "Music", 
 	name: "Music".localize("game topic"),
