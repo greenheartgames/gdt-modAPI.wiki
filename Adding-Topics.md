@@ -15,5 +15,5 @@ GDT.addTopics([
 
 For an explanation on genreWeightings and audienceWeightings see [Weightings](Weightings).
 
-###Advanced uses
+### Advanced uses
 For finely controlling how a topic is judged during development and review, you can provide the _optional_ missionOverrides property. See [missionOverrides](missionOverrides) for an example and explanation.
