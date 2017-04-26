@@ -6,17 +6,17 @@ If you want to discuss modding please head to our forum and use the [modding cat
 
 
 
-##How-To's
+## How-To's
 
 [Creating Mods](wiki/Creating-Mods)
 
-[Advanced Modding](wiki/Advanced Modding)
+[Advanced Modding](wiki/Advanced-Modding)
 
-[Debugging Mods](wiki/Debugging Mods)
+[Debugging Mods](wiki/Debugging-Mods)
 
-##API Documentation
+## API Documentation
 
-[GDT.addTopics](wiki/Adding Topics)
+[GDT.addTopics](wiki/Adding-Topics)
 
 [GDT.addEvent](wiki/GDT.addEvent)
 
