@@ -3,6 +3,16 @@ The Desktop version of Game Dev Tycoon is powered by [node-webkit](https://githu
 To debug mods, you can enable a toolbar in Game Dev Tycoon by editing the `package.json` file which lives inside the root folder of the Game Dev Tycoon installation.
 
 Just set the `toolbar` parameter that is visible inside the `package.json` to true.
+```
+#package.json
+{
+  ...
+  "window": {
+    "toolbar": true
+  },
+  ...
+}
+```
 
 When you start Game Dev Tycoon, you can see the node-webkit toolbar. Remember that you can also switch into windowed mode from the games settings menu which will make debugging easier.
 
