@@ -65,6 +65,12 @@ var handler = function (e) {
 GDT.on(GDT.eventKeys.gameplay.weekProceeded, handler);
 ```
 
+### Settings tabs
+Since v1.6.8 of the game you can use `GDT.addSettingsTab(title, content)` to add a tab under the games settings menu. The content should be a jQuery element with the HTML content that you want to display within the tab.
+
+Note:
+If you are using the old UltimateLib's `UltimateLib.Configuration.addTab` feature, this will now automatically use the above method to add content to the settings panel.
+
 #### Advanced uses
 
 Most of the events pass more information via the parameter passed to the handler and assign a `this` object of interest. If the documentation does not say then it's best to check this out in DEBUG to see what data is available.
