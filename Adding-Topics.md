@@ -15,7 +15,7 @@ GDT.addTopics([
 
 For an explanation on genreWeightings and audienceWeightings see [Weightings](Weightings).
 
-You can also provide a iconUrl for a topic which should be 256x256 pixels. If it is not provided the 'generic.png' under `\images\topic icons` will be used instead.
+You can also provide a `iconUrl` for a topic which should be 256x256 pixels. If it is not provided the 'generic.png' under `\images\topic icons` will be used instead.
 
 
 ### Advanced uses
