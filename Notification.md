@@ -1,4 +1,4 @@
-The `Notification` object is the central way to define what is shown in a popup-message.
+The `Notification` object is the central way to define what is shown in a popup-message (or in the side-bar) in game.
 
 Creating the object
 
