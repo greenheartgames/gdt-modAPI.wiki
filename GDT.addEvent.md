@@ -6,7 +6,7 @@ Events can be anything from simple popup messages that show at a certain date, t
 
 You can add an event by calling `GDT.addEvent` and passing in a event object.
 
-###object definition
+### object definition
 
 property (__bold__ means mandatory) | description
 -----|-----
