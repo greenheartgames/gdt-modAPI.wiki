@@ -8,4 +8,4 @@ Note that this will call pause/resume as well as dynamically adjust the timeScal
 
 Please also note that when loading a game we can't magically restore your animations because we can't restore callbacks and find your UI elements. If you need animation state to be persisted between saves, you'll have to re-create your animations on load, then re-add them to the `GameManager.addGsapAnimationToGameTime(tl);` method.
 
-To forward your animations to the correct game-time, you can remember the `GameManager.gameTime` at the start of the animation and calculate the delta, then forward the animation via GSAPS `.totalTime()` method ([documentation](https://greensock.com/docs/TweenMax/totalTime)).
+To forward your animations to the correct game-time, you can remember the `GameManager.gameTime` at the start of the animation and calculate the delta, then forward the animation via GSAP's `.totalTime()` method ([documentation](https://greensock.com/docs/TweenMax/totalTime)).
