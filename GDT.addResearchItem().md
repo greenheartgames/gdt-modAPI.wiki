@@ -1,6 +1,11 @@
-Add a custom research item to the game...
+Add a custom research item to the game.
 
-Example
+### Parameters
+Parameter | Data Type | Description
+----|----|----
+research | object | The custom research item
+
+### Example
 
 ```
 GDT.addResearchItem({
@@ -44,6 +49,6 @@ __14__ | 300 | 30 | 1.6M | 300 | 500K
 ### Notes
 
 * Bolded properties are required.
-* `*` fields are required when `v` is not provided.
+* `*` fields are required when `v` is not provided (Must use `Research.engineItems.push(research)` instead).
 * The function for `canResearch` accepts the [Company](https://github.com/greenheartgames/gdt-modAPI/wiki/GameManager.company) object as its first parameter.
 * The function for `complete` accepts the [Company](https://github.com/greenheartgames/gdt-modAPI/wiki/GameManager.company) object as its first parameter.
