@@ -45,5 +45,5 @@ __14__ | 300 | 30 | 1.6M | 300 | 500K
 
 * Bolded properties are required.
 * `*` fields are required when `v` is not provided.
-* The function for `canResearch` accepts the Company object as its first parameter.
-* The function for `complete` accepts the Company object as its first parameter.
+* The function for `canResearch` accepts the [Company](https://github.com/greenheartgames/gdt-modAPI/wiki/GameManager.company) object as its first parameter.
+* The function for `complete` accepts the [Company](https://github.com/greenheartgames/gdt-modAPI/wiki/GameManager.company) object as its first parameter.
