@@ -3,17 +3,16 @@ Add a custom research item to the game...
 Example
 
 ```
-GDT.addResearchItem(
-	{
-		id: "Swift Loading",
-		name: "Swift loading".localize(),
-		v: 4,
-		canResearch: function (company) {
-			return LevelCalculator.getMissionLevel('Level Design') > 5 //The 'Level Design' level has to 6 or higher
-		},
-		category: "Level Design",
-		categoryDisplayName: "Level Design".localize()
-	});
+GDT.addResearchItem({
+    id: "Swift Loading",
+    name: "Swift loading".localize(),
+    v: 4,
+    canResearch: function (company) {
+        return LevelCalculator.getMissionLevel('Level Design') > 5 // The 'Level Design' level has to 6 or higher
+    },
+    category: "Level Design",
+    categoryDisplayName: "Level Design".localize()
+});
 ```
 
 ### Research object
