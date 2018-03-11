@@ -16,7 +16,7 @@ GDT.addResearchItem(
 	});
 ```
 
-###Research object
+### Research object
 
 member (bold is mandatory) | description
 ----|----
