@@ -18,12 +18,15 @@ GDT.addResearchItem(
 
 ### Research object
 
-member (bold is mandatory) | description
+member | description
 ----|----
 __id__ | globally unique id
 __name__ | display name
 __v__| the technology level of the research
-__category__| the category the research belongs to, must be: "Dialogs" "AI" "Level Design" "Gameplay" "Engine" "Story/Quests" "Sound" "Graphic" or "World Design"
+pointsCost* | The number of research points that the research item costs
+pointsCostAdjustment | The offset from the points cost lookup table below
+duration* | The time it takes (in milliseconds) to research the item.
+__category__| the category the research belongs to, must be: "Genera", "Dialogs", "AI", "Level Design", "Gameplay", "Engine", "Story/Quests", "Sound", "Graphic", or "World Design"
 __categoryDisplayName__| almost the same as the normal category property, but this category your research will be placed when you create a custom engine
 
 __V value__ | Points Cost | Duration | Dev Cost | Engine Points | Engine Cost
@@ -36,6 +39,8 @@ __8__ | 100 | 16 | 400K | 80 | 140K
 __10__ | 150 | 20 | 600K | 120 | 180K
 __12__ | 250 | 25 | 1.2M | 200 | 350K
 __14__ | 300 | 30 | 1.6M | 300 | 500K
+
 ### Notes
 
-* All properties are required.
+* Bolded properties are required.
+* `*` fields are required when `v` is not provided
