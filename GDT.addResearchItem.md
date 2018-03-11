@@ -17,16 +17,18 @@ GDT.addResearchItem({
 
 ### Research object
 
-member | description
-----|----
-__id__ | globally unique id
-__name__ | display name
-__v__| the technology level of the research
-pointsCost* | The number of research points that the research item costs
-pointsCostAdjustment | The offset from the points cost lookup table below
-duration* | The time it takes (in milliseconds) to research the item.
-__category__| the category the research belongs to, must be: "Genera", "Dialogs", "AI", "Level Design", "Gameplay", "Engine", "Story/Quests", "Sound", "Graphic", or "World Design"
-__categoryDisplayName__| almost the same as the normal category property, but this category your research will be placed when you create a custom engine
+Member | Data Type | Description
+----|----|----
+__id__ | string | The unique identifier of the research item
+__name__ | string | The display name of the research item
+__v__ | integer | The technology level of the research
+pointsCost* | integer | The number of research points that the research item costs
+pointsCostAdjustment | integer | The offset from the points cost lookup table below
+duration* | integer | The time it takes (in milliseconds) to research the item.
+__category__ | string | The category the research belongs to, must be: "Genera", "Dialogs", "AI", "Level Design", "Gameplay", "Engine", "Story/Quests", "Sound", "Graphic", or "World Design"
+__categoryDisplayName__ | string | Almost the same as the normal category property, but this category your research will be placed when you create a custom engine
+canResearch | function | A function which returns whether or not the item can be researched
+complete | function | A callback function which is invoked once the item has been researched
 
 __V value__ | Points Cost | Duration | Dev Cost | Engine Points | Engine Cost
 ----|----|----|----|----|----
@@ -42,4 +44,6 @@ __14__ | 300 | 30 | 1.6M | 300 | 500K
 ### Notes
 
 * Bolded properties are required.
-* `*` fields are required when `v` is not provided
+* `*` fields are required when `v` is not provided.
+* The function for `canResearch` accepts the Company object as its first parameter.
+* The function for `complete` accepts the Company object as its first parameter.
