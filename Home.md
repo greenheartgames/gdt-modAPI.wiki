@@ -16,15 +16,15 @@ If you want to discuss modding please head to our forum and use the [modding cat
 
 ## API Documentation
 
-[GDT.addTopics](wiki/Adding-Topics)
+[GDT.addTopics()](wiki/Adding-Topics)
 
-[GDT.addEvent](wiki/GDT.addEvent)
+[GDT.addEvent()](wiki/GDT.addEvent)
 
-[GDT.addPlatform](wiki/GDT.addPlatform)
+[GDT.addPlatform()](wiki/GDT.addPlatform)
 
-[GDT.addResearchItem](wiki/GDT.addResearchItem)
+[GDT.addResearchItem()](wiki/GDT.addResearchItem)
 
-[GDT.getDataStore](wiki/GDT.getDataStore) (persisting mod-specific data)
+[GDT.getDataStore()](wiki/GDT.getDataStore) (persisting mod-specific data)
 
 ### Game Code object documentation
 
