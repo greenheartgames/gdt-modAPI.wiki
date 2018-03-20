@@ -20,7 +20,7 @@ If you want to discuss modding please head to our forum and use the [modding cat
 
 [GDT.addEvent()](wiki/GDT.addEvent)
 
-[GDT.addPlatform()](wiki/GDT.addPlatform)
+[GDT.addPlatform()](wiki/GDT.addPlatform())
 
 [GDT.addResearchItem()](wiki/GDT.addResearchItem)
 
