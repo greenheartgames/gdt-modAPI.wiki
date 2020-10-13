@@ -11,7 +11,7 @@ Therefore nwjs needs to be replaced with the SDK version as a first step.
 ### Mac OSX:
 
 * Download: [nwjs SDK fow Mac OS X 64bit](https://dl.nwjs.io/v0.49.0/nwjs-sdk-v0.49.0-osx-x64.zip)
-* Copy the folder Frameworks,MacOS within nwjs/Contents to "Game Dev Tycoon.app/Contents" and replace it.
+* Copy the folders Frameworks and MacOS within nwjs/Contents to "Game Dev Tycoon.app/Contents" and replace it.
 
 
 After that you can debug Game Dev Tycoon. (When the game is running, just right click anywhere and click on "Inspect")
