@@ -5,15 +5,13 @@ Therefore nwjs needs to be replaced with the SDK version as a first step.
 
 ### Windows:
 
-Download: [nwjs SDK for windows 32bit](https://dl.nwjs.io/v0.49.0/nwjs-sdk-v0.49.0-win-ia32.zip)
-
-Replace: Copy everthing within the folder "nwjs-sdk-v0.49.0-win-ia32" to the installation folder of Game Dev Tycoon and overwrite the existing files.
+* Download: [nwjs SDK for windows 32bit](https://dl.nwjs.io/v0.49.0/nwjs-sdk-v0.49.0-win-ia32.zip)
+* Replace: Copy everthing within the folder "nwjs-sdk-v0.49.0-win-ia32" to the installation folder of Game Dev Tycoon and overwrite the existing files.
 
 ### Mac OSX:
 
-Download: [nwjs SDK fow Mac OS X 64bit](https://dl.nwjs.io/v0.49.0/nwjs-sdk-v0.49.0-osx-x64.zip)
-
-Replace: Copy the folder Frameworks,MacOS within nwjs/Contents to "Game Dev Tycoon.app/Contents".
+* Download: [nwjs SDK fow Mac OS X 64bit](https://dl.nwjs.io/v0.49.0/nwjs-sdk-v0.49.0-osx-x64.zip)
+* Replace: Copy the folder Frameworks,MacOS within nwjs/Contents to "Game Dev Tycoon.app/Contents".
 
 
 After that you can debug Game Dev Tycoon. (When the game is running, just right click anywhere and click on "Inspect")
