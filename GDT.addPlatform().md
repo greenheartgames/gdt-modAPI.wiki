@@ -51,7 +51,7 @@ __genreWeightings__ | see [Weightings](Weightings)
 __audienceWeightings__ | see [Weightings](Weightings)
 __techLevel__ | how advanced the technology of this console is (between 1 (very low tech) to 7 (very high tech)
 __iconUri__ | the uri to the image file for this console. image should be square and 200x200
-events | array of Event objects to define a story for this console (see [GDT.AddEvent](GDT.AddEvent))
+events | array of Event objects to define a story for this console (see [GDT.AddEvent](GDT.addEvent()))
 
 __*__all Dates will be affected by the gameLengthModifier, see [Date](Date) for details.
 ### Notes
