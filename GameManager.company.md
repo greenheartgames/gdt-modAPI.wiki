@@ -5,6 +5,7 @@ member | description
 ----|----
 currentGame|A [Game](Game) object of the game currently in development
 currentLevel|integer value between 1 and 4, corresponding to the office that the player is currently in.
+gameLog|array of all released games.
 notifications|a array of future [Notifications](Notification) to be shown. you can add a [Notification](Notification) object via .push()
 activeNotifications|(advanced use) array that can be used to inject Notifications while a event is processing. See [GDT.AddEvent](GDT.AddEvent) for an example.
 __methods__|__description__
